@@ -22,6 +22,10 @@ app.get('/product/:name', (req, res) => {
     res.send(`${productName} available`)
 })
 
+app.use((req, res) => {
+    res.status(404).send('404 sahypa tapylmady')
+})
+
 app.listen(port, () => {
     console.log(`App is live at ${port}`)
 })
